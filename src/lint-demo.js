@@ -1,4 +1,2 @@
-// Intentional ESLint failure for the classroom pipeline demonstration.
-const intentionallyUnused = 'remove this variable to fix lint';
-
+// ESLint-clean example file kept for the CI exercise.
 export const lintDemo = true;
