@@ -1,19 +1,26 @@
-# React + Vite
+# KitobShop
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A small React + Vite starter project for a digital book shop.
 
-Currently, two official plugins are available:
+[![KitobShop CI](https://github.com/Saidkamol17/Posle_svonka/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Saidkamol17/Posle_svonka/actions/workflows/ci.yml)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## CI pipeline
 
-## React Compiler
+Every push and pull request runs these four steps in order:
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+1. Install dependencies — `npm install`
+2. Test — `npm test`
+3. Lint — `npm run lint`
+4. Build — `npm run build`
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+The workflow stops at the first failed step. A successful run turns the badge green.
 
-## Expanding the ESLint configuration
+## Run locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm test
+npm run lint
+npm run build
+npm run dev
+```
